@@ -1,5 +1,5 @@
 ## Project
-In this project, we will design a program that checks whether the theses given to Boğaziçi University Faculty of Sciences are in compliance with the rules.
+The requirements and explanations presented in the following pages aim to pro- vide guidance to graduate students preparing theses to be submitted to the Institute for Graduate Studies in Science and Engineering at Bog ̆azi ̧ci University (henceforth re- ferred to as ‘the Institute’). These guidelines are not intended, however, as a complete manual for the writing of theses.
 
-* Requirements
+* [Requirements](https://github.com/ahmetkudu/thesis-rules-checker/wiki/Requirements)
 * Questions about Requirements
