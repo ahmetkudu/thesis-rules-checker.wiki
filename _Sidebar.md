@@ -7,5 +7,5 @@
 ## Personal Effort
 
 ## Templates
-*[Issue Template](https://github.com/ahmetkudu/thesis-rules-checker/wiki/Issue-Template)
+* [Issue Template](https://github.com/ahmetkudu/thesis-rules-checker/wiki/Issue-Template)
 
