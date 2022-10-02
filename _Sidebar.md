@@ -8,4 +8,5 @@
 
 ## Templates
 * [Issue Template](https://github.com/ahmetkudu/thesis-rules-checker/wiki/Issue-Template)
+* [Meeting Notes Template](https://github.com/ahmetkudu/thesis-rules-checker/wiki/Meeting-Notes-Template)
 
