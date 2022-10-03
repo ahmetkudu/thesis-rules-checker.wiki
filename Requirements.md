@@ -75,25 +75,15 @@
 </details>
 
 <details>
-<summary><b>6. Margins</b></summary>
+<summary><b>6. Headings </b></summary>
 
-  * 6.1 Left margin shall be 3.5 cm from the left edge of the paper. 
-  * 6.2 Right margin shall be 2 cm from the right edge of the paper. 
-  * 6.3 Top margin shall be 3.5 cm from the top edge of the paper.
-  * 6.5 Bottom margin shall be at least 2 cm from the bottom edge of the paper.
-  * 6.6 Figures and Tables shall adhere to those above margins.
-</details>
-
-<details>
-<summary><b>7. Headings </b></summary>
-
-  * 7.1 Headings shall be in the same font as the rest of the text. 
-  * 7.2 They shall feature no quotation nor punctuation marks other than the period following the Heading number.
-  * 7.3 There should be at most four levels of Headings: Main Headings, Second Headings, First Subheadings and Second Subheadings.
-  * 7.4 Special captions to designate Theorems, Corollaries, Lemmas, Definitions, Remarks and Propositions should be deployed.
-  * 7.5 Headings shall be followed by at least one line of text (i.e. Headings should not directly be followed by Tables or Figures).
+  * 6.1 Headings shall be in the same font as the rest of the text. 
+  * 6.2 They shall feature no quotation nor punctuation marks other than the period following the Heading number.
+  * 6.3 There should be at most four levels of Headings: Main Headings, Second Headings, First Subheadings and Second Subheadings.
+  * 6.4 Special captions to designate Theorems, Corollaries, Lemmas, Definitions, Remarks and Propositions should be deployed.
+  * 6.5 Headings shall be followed by at least one line of text (i.e. Headings should not directly be followed by Tables or Figures).
   * <details>
-    <summary><b>7.6 Main Headings </b></summary>
-     7.6.1 Main Headings shall begin a new page. 
+    <summary><b>6.6 Main Headings </b></summary>
+     6.6.1 Main Headings shall begin a new page. 
     </details>
 </details>
