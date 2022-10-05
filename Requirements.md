@@ -87,3 +87,55 @@
      6.6.1 Main Headings shall begin a new page. 
     </details>
 </details>
+
+<details>
+<summary><b>7. Paragprahs</b></summary>
+
+  * 7.1 First lines of all paragraphs shall be indented by one centimeter.
+  * 7.2 A new paragraph shall not begin at the bottom of a page unless at least two lines of the paragraph may be printed on that page.
+  * 7.3 Each paragraph shall be separated from the preceding and succeeding paragraphs by an empty line of text.
+</details>
+
+<details>
+<summary><b>8. List Items</b></summary>
+
+  * 8.1 Lists composed of successive lines of text or paragraphs may, for clarity, be preceded by a bullet (•) or enumerated as (i), (ii), (iii), etc.
+  * 8.2 Boldface or italic characters shall not be used in list items.
+  * 8.3 Certain information such as enzyme lists and lists of chemical supplies shall be presented in tables rather than paragraph lists.
+  * 8.4 Second level of list items shall be preceded by a bullet if the first level items are enumerated; on the other hand, if the first level items are preceded by a bullet, then the second level items must be enumerated.
+  * 8.5 Third-level lists shall not be allowed.
+</details>
+
+<details>
+<summary><b>9. Footnotes</b></summary>
+
+  * 9.1 Footnote references shall be indicated in the text by a superscript Arabic number immediately following the word, phrase, or sentence which the footnote concerns.
+  * 9.2 Footnotes shall be sequentially numbered on each page and in the entire thesis.
+
+</details>
+
+<details>
+<summary><b>10. Bibliographical Material</summary>
+
+  * 10.1 The references shall be listed in the bibliography in the order of appearance in the text
+  * 10.2 The references shall be numbered accordingly using Arabic numerals as 1., 2. … (this will be referred to as the “enumerated reference list”).
+  * 10.3 The numerical reference of bibliographical material shall be indicated in the text by an Arabic numeral in square brackets (for example “[8]”) placed in the text immediately following the name, word, phrase, or sentence which the reference concerns (in some cases, this may be the author’s name).
+  * 10.4 When two bibliographical references are to be cited, they shall be separated by a comma (for example “[8,9]”)
+  * 10.5 When three or more consecutive bibliographical references are to be cited, the first and the last shall be given, separated by a dash line (for example “[8-12]”, “[6], [8-12], [17]”).
+  * 10.6 In the References section, references which do not exceed 10 authors shall be written openly.
+  * 10.7 The “et al.” expression shall only be used when there are more than 10 authors for a reference.
+  * 10.8 Book references shall be in the following format:
+Firstauthorsurname, F.A. and S.A. Surname, Title of the Book, Second Edition (only if other than the first), Publisher Name, City, Year.
+  * 10.9 Journal article references shall be in the following format:
+Firstauthorsurname, F.A. and S.A. Surname, “Title of the Article”, Title of the Journal, Vol. X, No. Y, page number (p. 5 or pp. 5-10), year of publication.
+  * 10.10 Conference proceeding references shall be in the following format:
+Firstauthorsurname, F.A. and S.A. Surname, “Title of the Article”, in Title of the Proceedings, Editors, Location, Vol. X (if exists), page number (p. 5 or pp. 5-10), year.
+  * 10.11 Dissertation references should be in the following format:
+Authorsurname, F.A., Title of the Dissertation, Level (Ph.D. Thesis or M.S. Thesis), Name of Higher Education Institute, Year.
+  * 10.12 Website references shall be in the following format:
+Authorsurname, F.A. AND/OR Name of Authoring Body/Organization, “Title of the Web Material”, Publishing Year, URL, last access date.
+  * 10.13 Patent references shall be in the following format:
+Lastname F., ”Title of Patent”, U.S. Patent Number, Month Day, Year. Available: URL or Database Name, Accessed on: Month Day, Year.
+  * 10.14 Preprint references shall be in the following format:
+Authorsurname, F.A., “Title of the Material”, arXiv Preprint number, Publishing Year.
+</details>
