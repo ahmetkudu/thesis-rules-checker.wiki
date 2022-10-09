@@ -139,3 +139,52 @@ Lastname F., ”Title of Patent”, U.S. Patent Number, Month Day, Year. Availab
   * 10.14 Preprint references shall be in the following format:
 Authorsurname, F.A., “Title of the Material”, arXiv Preprint number, Publishing Year.
 </details>
+
+<details>
+<summary><b>11. Mathematical Expressions</b></summary>
+
+  * 11.1 Mathematical symbols and expressions within the text should be written with the same font used in the equation or equation array environments in order to separate them from the regular text could be italic font.  
+  * 11.2 Mathematical expressions, equations and equation arrays should be part of the text and should be treated as images or floating object. This means that :
+    * (i) They should be placed with one line spacing between preceding and following text.
+    * (ii) If they finish the sentence, they should be ended with a full stop. 
+    * (iii) If the sentence continues after the mathematical expression, it should not have a paragraph indentation. 
+    * (iv) If the sentence continues after the mathematical expression, it should not start with a capital letter.
+  * 11.3 Multiple equations or mathematical expressions should be written in an equation array environment. This guarantees:
+    * (i) the single line spacing between these expressions. 
+    * (ii) the individual lines should be aligned such that the first equality (or inequality or similarity) signs are in line with each other. 
+  * 11.4 Mathematical expressions should be referred to after they appear first and not before. Try to avoid forward referencing. 
+    * (i) the single line spacing between these expressions. 
+    * (ii) the individual lines should be aligned such that the first equality (or inequality or similarity) signs are in line with each other. 
+
+</details>
+
+<details>
+<summary><b>12. Tables and Figures</b></summary>
+
+  * 12.1 All floating items such as graphs, charts, photographs, illustrations and lists should be considered and designated as a Figure or a Table, whichever is appropriate.
+  * 12.2 To ensure acceptable print, all drawings, graphs, illustrations and similar graphical material should be prepared with sufficient resolution. 
+  * 12.3 All text in Figures and Tables should be clearly legible with and should appear in at least 8 points.
+  * 12.4 All Tables and Figures should be captioned and enumerated in the form “X.Y” wherein “X” refers to the number (or letter, if in Appendix) of the current Main Heading, and “Y” increases sequentially staring with unity at each Main Heading, separately for Figures and Tables.
+  * 12.5 Table captions should be located above the Tables.  
+  * 12.6 Figure captions should be placed below the Figures.
+  * 12.7 All captions should include the label and the number followed by a period and a space (such as “Table 3.1. ” or “Figure A.1. ” if in appendix), followed by an explanatory text referring to the content of the Table or Figure.
+  * 12.8 Only the first word of the caption text should be capitalized and the text should end with a period; it should not be boldface or italic.
+  * 12.9 All Figures, Tables and their captions should be centered in accordance with Section 2.3.
+  * 12.10 Captions should continue at most for 5 lines. 
+  * 12.11 Reference to a Figure/Table may come before or after the Figure/Table as long as the reference is clearly indicated and understood. 
+  * 12.12 If there are too many consecutive and related Figures/Tables, they should be presented in the appendix.
+  * 12.13 When a Figure contains sub-figures, each sub-figure must be marked with a lowercase letter in parenthesis starting with “(a)”.
+  * 12.14 There should be a single caption for the whole Figure within which each sub-figure is explicitly referred to and explained (such as “Figure 3.8. (a) The picture, (b) the bigger picture.”). 
+  * 12.15 Figures should not be divided to and continued on multiple pages. 
+  * 12.16 When a Table is divided into two or more pages, each part should have the same label, number and text in its caption, but the captions of the second and the latter parts should end with the expression “(cont.).” to indicate continuation.
+  * 12.17 When a Table or a Figure is referenced in the text, the reference should include the label and the number with the first letter of the label in capital case (such as “Table 4.5” or “Figure 3.8” - note that no period is placed after the number).
+  * 12.18 A sub-figure may be directly referenced by indicating its label, number and sequence (such as “Figure 3.8a” or “Figure 3.8a and c”).
+  * 12.19 All Tables should be framed, both externally and internally, with single-line borders.
+  * 12.20 Tables should not have any background color. 
+  * 12.21 The text fonts used in the Tables should be consistent with the rest of the text.
+  * 12.22 The text fonts used in the Tables should be consistent with the rest of the text. 
+  * 12.23 Table headers may be boldface but colored texts are not allowed in these headers.
+  * 12.24 Figures should not have an embedded title in the graphics/charts/photographs/etc., and the Figure caption should include all the necessary information.
+  * 12.25 All axes of graphs should have titles.
+
+</details>
