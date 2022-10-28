@@ -2,6 +2,9 @@
 * [Requirements](https://github.com/ahmetkudu/thesis-rules-checker/wiki/Requirements)
 * Questions about Requirements
 
+### Appendix
+* [[Thesis Rules]]
+
 ## Meeting Notes
 
 ## Personal Effort
