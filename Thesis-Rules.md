@@ -1,13 +1,25 @@
-# THESIS RULES
+# 1. Character Fonts
 
-<details>
-  <summary><b>1. Character Fonts</b></summary>
+## 1.1 Font Family
+
+* 1.1.1 The thesis shall be written using either [Times](https://en.wikipedia.org/wiki/Times_New_Roman#Times), [Times New Roman](https://en.wikipedia.org/wiki/Times_New_Roman), or [Computer Modern](https://en.wikipedia.org/wiki/Computer_Modern) font families.
   
-  * 1.1 Text shall be typed in Times, Times New Roman or Computer Modern.
-  * 1.2 The font size shall be 12 points in the text including formulas, equations, table headings, table and figure captions.
-  * 1.3 Text appearing in figures and tables, as well as the text used in superscripts or subscripts, shall be at least 8 point.
-  * 1.4 Footnotes, long biographical quotes and extensive quotations shall be 10 points.
-</details>
+## 1.2 Font Size
+
+* 1.2.1 The font size shall be 12 points in paragraphs.
+* 1.2.2 The font size shall be 12 points in formulas.
+* 1.2.3 The font size shall be 12 points in equations.
+* 1.2.4 The font size shall be 12 points in table headings.
+* 1.2.5 The font size shall be 12 points in table captions.
+* 1.2.6 The font size shall be 12 points in figure captions.
+* 1.2.7 The font size shall be at least 8 points in figures.
+* 1.2.8 The font size shall be at least 8 points in tables.
+* 1.2.9 The font size shall be at least 8 points in superscripts.
+* 1.2.10 The font size shall be at least 8 points in subscripts.
+* 1.2.11 The font size shall be at least 8 points in subscripts.
+* 1.2.12 The font size shall be 10 points in the footnotes.
+* 1.2.13 The font size shall be 10 points in long biographical quotes.
+* 1.2.14 The font size shall be 10 points in extensive quotations.
 
 <details>
 <summary><b>2. Spacing</b></summary>
