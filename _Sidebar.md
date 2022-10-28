@@ -1,17 +1,19 @@
-## Project
+# 🏠 [[Home]]
+
+## 💻 Project
 * [[Requirements]]
 * [[Questions About Requirements]]
 
-### Appendix
+### 📁 Appendix
 * [[Thesis Rules]]
 
-## Meeting Notes
+## ✍️ Meeting Notes
 
-## Personal Effort
+## 💪 Personal Effort
 * [[Alihan Çelikcan]]
 * [[Ahmet Kudu]]
 
-## Templates
+## 📄 Templates
 * [[Issue Template]]
 * [[Meeting Notes Template]]
 
