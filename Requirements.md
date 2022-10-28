@@ -1,3 +1,10 @@
+# GLOSSARY
+* **User:** The user can be the thesis author or the authorities, that is, anyone who wants to check if the thesis adheres to the rules.
+* **Thesis File:** The file that will be checked against the thesis writing rules.
+* **Report:** The output file that lists the rule violations found in the thesis file.
+
+***
+
 ## User Requirements
 <details>
   <summary><b>1. Character Fonts</b></summary>
