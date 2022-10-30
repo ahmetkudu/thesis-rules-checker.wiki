@@ -154,33 +154,34 @@ Authorsurname, F.A., "Title of the Material", arXiv Preprint number, Publishing 
 
 11.4.1. A mathematical expression shall not be referenced before its introduction.
 
-<details>
-<summary><b>12. Tables and Figures</b></summary>
+# 12. Tables and Figures
 
-  * 12.1 All floating items such as graphs, charts, photographs, illustrations and lists should be considered and designated as a Figure or a Table, whichever is appropriate.
-  * 12.2 To ensure acceptable print, all drawings, graphs, illustrations and similar graphical material should be prepared with sufficient resolution. 
-  * 12.3 All text in Figures and Tables should be clearly legible with and should appear in at least 8 points.
-  * 12.4 All Tables and Figures should be captioned and enumerated in the form “X.Y” wherein “X” refers to the number (or letter, if in Appendix) of the current Main Heading, and “Y” increases sequentially staring with unity at each Main Heading, separately for Figures and Tables.
-  * 12.5 Table captions should be located above the Tables.  
-  * 12.6 Figure captions should be placed below the Figures.
-  * 12.7 All captions should include the label and the number followed by a period and a space (such as “Table 3.1. ” or “Figure A.1. ” if in appendix), followed by an explanatory text referring to the content of the Table or Figure.
-  * 12.8 Only the first word of the caption text should be capitalized and the text should end with a period; it should not be boldface or italic.
-  * 12.9 All Figures, Tables and their captions should be centered in accordance with Section 2.3.
-  * 12.10 Captions should continue at most for 5 lines. 
-  * 12.11 Reference to a Figure/Table may come before or after the Figure/Table as long as the reference is clearly indicated and understood. 
-  * 12.12 If there are too many consecutive and related Figures/Tables, they should be presented in the appendix.
-  * 12.13 When a Figure contains sub-figures, each sub-figure must be marked with a lowercase letter in parenthesis starting with “(a)”.
-  * 12.14 There should be a single caption for the whole Figure within which each sub-figure is explicitly referred to and explained (such as “Figure 3.8. (a) The picture, (b) the bigger picture.”). 
-  * 12.15 Figures should not be divided to and continued on multiple pages. 
-  * 12.16 When a Table is divided into two or more pages, each part should have the same label, number and text in its caption, but the captions of the second and the latter parts should end with the expression “(cont.).” to indicate continuation.
-  * 12.17 When a Table or a Figure is referenced in the text, the reference should include the label and the number with the first letter of the label in capital case (such as “Table 4.5” or “Figure 3.8” - note that no period is placed after the number).
-  * 12.18 A sub-figure may be directly referenced by indicating its label, number and sequence (such as “Figure 3.8a” or “Figure 3.8a and c”).
-  * 12.19 All Tables should be framed, both externally and internally, with single-line borders.
-  * 12.20 Tables should not have any background color. 
-  * 12.21 The text fonts used in the Tables should be consistent with the rest of the text.
-  * 12.22 The text fonts used in the Tables should be consistent with the rest of the text. 
-  * 12.23 Table headers may be boldface but colored texts are not allowed in these headers.
-  * 12.24 Figures should not have an embedded title in the graphics/charts/photographs/etc., and the Figure caption should include all the necessary information.
-  * 12.25 All axes of graphs should have titles.
-
-</details>
+* 12.1. All floating items such as graphs, charts, photographs, illustrations, and lists shall be considered and designated as a Figure or a Table, whichever is appropriate.
+* 12.2. To ensure acceptable print, all drawings, graphs, illustrations, and similar graphical material shall be prepared with sufficient resolution. 
+* 12.3. All Tables and Figures shall be captioned and enumerated in the form "X.Y" wherein "X" refers to the number (or letter, if in Appendix) of the current Main Heading, and "Y" increases sequentially starting with unity at each Main Heading, separately for Figures and Tables.
+* 12.4. Table captions shall be located above the Tables.  
+* 12.5. Figure captions shall be placed below the Figures.
+* 12.6. All captions shall include the label and the number followed by a period and space (such as "Table 3.1." or "Figure A.1." if in the appendix)
+* 12.7. All captions shall be followed by an explanatory text referring to the content of the Table or Figure.
+* 12.8. Only the first word of the caption text should be capitalized
+* 12.9. The caption text shall end with a period
+* 12.10. The caption text shall not be in boldface
+* 12.11. The caption text shall not be in italics
+* 12.12. All Figures, Tables, and their captions shall be centered
+* 12.13. Captions shall be at most 5 lines long. 
+* 12.14. Reference to a Figure/Table may come before or after the Figure/Table as long as the reference is clearly indicated and understood. 
+* 12.15. If there are too many consecutive and related Figures/Tables, they shall be presented in the appendix.
+* 12.16. When a Figure contains sub-figures, each sub-figure must be marked with a lowercase letter in parentheses starting with "(a)".
+* 12.17. There shall be a single caption for the whole Figure within which each sub-figure is explicitly referred to and explained (such as "Figure 3.8. (a) The picture, (b) the bigger picture."). 
+* 12.18. Figures shall not be divided into and continued on multiple pages. 
+* 12.19. When a Table is divided into two or more pages, each part shall have the same label, number, and text in its caption, but the captions of the second and the latter parts should end with the expression "(cont.)." to indicate continuation.
+* 12.20. When a Table or a Figure is referenced in the text, the reference shall include the label and the number with the first letter of the label in upper case (such as "Table 4.5" or "Figure 3.8" - note that no period is placed after the number).
+* 12.21. A sub-figure may be directly referenced by indicating its label, number, and sequence (such as "Figure 3.8a" or "Figure 3.8a and c").
+* 12.22. All Tables should be framed, both externally and internally, with single-line borders.
+* 12.23. Tables shall not have any background color.
+* 12.24. The text fonts used in the Tables shall be consistent with the rest of the text. 
+* 12.25. Table headers may be in boldface
+* 12.26. Table headers shall not be in color
+* 12.27. Figures shall not have an embedded title in the graphics/charts/photographs/etc.
+* 12.28. The Figure caption shall include all the necessary information.
+* 12.29. All axes of graphs shall have titles.
