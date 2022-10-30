@@ -21,49 +21,40 @@
 * 1.2.13 The font size shall be 10 points in long biographical quotes.
 * 1.2.14 The font size shall be 10 points in extensive quotations.
 
-<details>
-<summary><b>2. Spacing</b></summary>
+# 2. Spacing
 
-  * 2.1 Spacing of the text material shall be 1.5, exceptions:
-    * 2.1.1 Footnotes shall be single spacing.
-    * 2.1.2 Long biographical quotes shall be single spacing.
-    * 2.1.3 Extensive quotations shall be single spacing and indented 1 cm relative to the text material.
-    * 2.1.4 Equations and equation arrays shall be single spacing before and after. 
-    * 2.1.5 Footnotes shall be single spacing.
-    * 2.1.6 Long biographical quotes shall be single spacing.
-  * 2.2 Spacing of figures is given in the ordered list below: 
-    * (i) Last line of a paragraph,
-    * (ii) One line of empty space,
-    * (iii) Figure,
-    * (iv) One line of empty space,
-    * (v) Figure Caption ,
-    * (vi) One line of empty space,
-    * (vii) First line of a new paragraph.
-  * 2.3 Spacing of tables is given in the ordered list below:
-    * (i) Last line of a paragraph,
-    * (ii) One line of empty space,
-    * (iii) Table caption,
-    * (iv) Half a line of empty space,
-    * (v) Table,
-    * (vi) One line of empty space,
-    * (vii) First line of a new paragraph.
-</details>
+## 2.1. Spacing of Text
 
-<details>
-<summary><b>3. Centering</b></summary>
+* 2.1.1. Footnotes shall use single spacing.
+* 2.1.2. Long biographical quotes shall use single spacing.
+* 2.1.3. Extensive quotations shall use single spacing.
+* 2.1.4. Extensive quotations shall be indented 1 cm relative to the text material.
+* 2.1.5. Equations and equation arrays shall use single spacing before and after. 
+* 2.1.6. Footnotes shall use single spacing.
+* 2.1.7. Long biographical quotes shall use single spacing.
 
-  * 3.1 The center point of titles and headings shall be 112 mm from the left edge of the paper or 98 mm from the right edge. 
-</details>
+## 2.2 Spacing of Figures
 
-<details>
-<summary><b>4. Margins</b></summary>
+* 2.2.1. The figure shall appear exactly after one line of empty space after the last line of a paragraph.
+* 2.2.2. The figure caption shall appear exactly after one line of empty space after the figure.
+* 2.2.3. The next paragraph shall start exactly after one line of empty space.
 
-  * 4.1 Left margin shall be 3.5 cm from the left edge of the paper. 
-  * 4.2 Right margin shall be 2 cm from the right edge of the paper. 
-  * 4.3 Top margin shall be 3.5 cm from the top edge of the paper.
-  * 4.5 Bottom margin shall be at least 2 cm from the bottom edge of the paper.
-  * 4.6 Figures and Tables shall adhere to those above margins.
-</details>
+## 2.3 Spacing of Tables
+
+* 2.2.1. The table caption shall appear exactly after one line of empty space after the last line of a paragraph.
+* 2.2.2. The table shall appear exactly after half a line of empty space after the table caption.
+* 2.2.3. The next paragraph shall start exactly after one line of empty space.
+
+# 3. Centering
+
+* 3.1. The center point of titles and headings shall be 112 mm from the left edge of the paper or 98 mm from the right edge.
+
+# 4. Margins
+
+* 4.1. The left margin shall be 3.5 cm from the left edge of the paper. 
+* 4.2. The right margin shall be 2 cm from the right edge of the paper. 
+* 4.3. The top margin shall be 3.5 cm from the top edge of the paper.
+* 4.4. The bottom margin shall be at least 2 cm from the bottom edge of the paper.
 
 <details>
 <summary><b>5. Pagination</b></summary>
