@@ -86,12 +86,12 @@
 * 6.5. Headings shall be followed by at least one line of text (i.e. Headings should not directly be followed by Tables or Figures).
 * 6.6. Main headings shall begin a new page. 
 
-<details>
-<summary><b>7. Paragprahs</b></summary>
-  * 7.1 First lines of all paragraphs shall be indented by one centimeter.
-  * 7.2 A new paragraph shall not begin at the bottom of a page unless at least two lines of the paragraph may be printed on that page.
-  * 7.3 Each paragraph shall be separated from the preceding and succeeding paragraphs by an empty line of text.
-</details>
+# 7. Paragraphs
+
+* 7.1. The first lines of all paragraphs shall be indented by one centimeter.
+* 7.2. A new paragraph shall not begin at the bottom of a page unless at least two lines of the paragraph may be printed on that page.
+* 7.3. Each paragraph shall be separated from the previous paragraph by an empty line.
+* 7.4. Each paragraph shall be separated from the following paragraph by an empty line.
 
 <details>
 <summary><b>8. List Items</b></summary>
