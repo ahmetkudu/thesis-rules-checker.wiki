@@ -77,23 +77,17 @@
 * 5.17. Page numbers shall not include suffixes (such as 25a, 25b, etc.) or punctuation (such as a dash or a period).
 * 5.18. The numbering in the main body of the thesis shall begin with page 1 and run consecutively to the last page.
 
-<details>
-<summary><b>6. Headings </b></summary>
+# 6. Headings
 
-  * 6.1 Headings shall be in the same font as the rest of the text. 
-  * 6.2 They shall feature no quotation nor punctuation marks other than the period following the Heading number.
-  * 6.3 There should be at most four levels of Headings: Main Headings, Second Headings, First Subheadings and Second Subheadings.
-  * 6.4 Special captions to designate Theorems, Corollaries, Lemmas, Definitions, Remarks and Propositions should be deployed.
-  * 6.5 Headings shall be followed by at least one line of text (i.e. Headings should not directly be followed by Tables or Figures).
-  * <details>
-    <summary><b>6.6 Main Headings </b></summary>
-     6.6.1 Main Headings shall begin a new page. 
-    </details>
-</details>
+* 6.1. Headings shall be in the same font as the rest of the text. 
+* 6.2. Headings shall not feature quotation or punctuation marks other than the period following the Heading number.
+* 6.3. There should be at most four levels of Headings: Main Headings, Second Headings, First Subheadings and Second Subheadings.
+* 6.4. Special captions to designate Theorems, Corollaries, Lemmas, Definitions, Remarks and Propositions should be deployed.
+* 6.5. Headings shall be followed by at least one line of text (i.e. Headings should not directly be followed by Tables or Figures).
+* 6.6. Main headings shall begin a new page. 
 
 <details>
 <summary><b>7. Paragprahs</b></summary>
-
   * 7.1 First lines of all paragraphs shall be indented by one centimeter.
   * 7.2 A new paragraph shall not begin at the bottom of a page unless at least two lines of the paragraph may be printed on that page.
   * 7.3 Each paragraph shall be separated from the preceding and succeeding paragraphs by an empty line of text.
