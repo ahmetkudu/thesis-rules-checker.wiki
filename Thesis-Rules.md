@@ -93,15 +93,15 @@
 * 7.3. Each paragraph shall be separated from the previous paragraph by an empty line.
 * 7.4. Each paragraph shall be separated from the following paragraph by an empty line.
 
-<details>
-<summary><b>8. List Items</b></summary>
+# 8. List Items
 
-  * 8.1 Lists composed of successive lines of text or paragraphs may, for clarity, be preceded by a bullet (•) or enumerated as (i), (ii), (iii), etc.
-  * 8.2 Boldface or italic characters shall not be used in list items.
-  * 8.3 Certain information such as enzyme lists and lists of chemical supplies shall be presented in tables rather than paragraph lists.
-  * 8.4 Second level of list items shall be preceded by a bullet if the first level items are enumerated; on the other hand, if the first level items are preceded by a bullet, then the second level items must be enumerated.
-  * 8.5 Third-level lists shall not be allowed.
-</details>
+* 8.1. Lists composed of successive lines of text or paragraphs may, for clarity, be preceded by a bullet (•) or enumerated as (i), (ii), (iii), etc.
+* 8.2. Boldface characters shall not be used in list items.
+* 8.2. Italic characters shall not be used in list items.
+* 8.3. Certain information such as enzyme lists and lists of chemical supplies shall be presented in tables rather than paragraph lists.
+* 8.4. The second level of list items shall be preceded by a bullet if the first-level items are enumerated.
+* 8.4. The second-level items shall be enumerated if the first-level items are preceded by a bullet.
+* 8.5. There shall be no third-level list items.
 
 <details>
 <summary><b>9. Footnotes</b></summary>
