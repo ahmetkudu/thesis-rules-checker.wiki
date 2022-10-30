@@ -56,27 +56,26 @@
 * 4.3. The top margin shall be 3.5 cm from the top edge of the paper.
 * 4.4. The bottom margin shall be at least 2 cm from the bottom edge of the paper.
 
-<details>
-<summary><b>5. Pagination</b></summary>
+# 5. Pagination
 
-  * 5.1 Title Page shall not appear as but should be counted as page _i_.
-  * 5.2 Page of Approval shall appear as page _ii_. 
-  * 5.3 Dedication shall appear as page _iii_, if present.
-  * 5.4 Acknowledgements shall appear as page _iv_, if present.
-  * 5.5 Abstract shall appear as page _v_.
-  * 5.6 Summary shall appear as page _vi_.
-  * 5.7 Table of contents shall appear as page _vii_. 
-  * 5.8 List of figures shall appear as page _ix_, if present.
-  * 5.9 List of tables shall appear as page _iv_, if present.
-  * 5.10 List of symbols shall appear as page _x_, if present.
-  * 5.11 List of acronyms/abbreviations shall appear as page _xi_, if present.
-  * 5.12 Arabic numerals shall be used for the rest.
-  * 5.13 Each page shall be numbered unless there is a full-page landscape Figure or Table present on a page; page numbers are not printed on such pages, but the numbers continue to increment.
-  * 5.14 Page numbers shall be placed 2 cm from the top and the right edges of the pages.
-  * 5.15 Page numbers shall be in 12 points.
-  * 5.16 Use of suffixes (such as 25a, 25b, etc.) or punctuation (such as a dash or a period) shall not be in page numbers.
-  * 5.17 The numbering in the main body of the thesis shall begin with page 1 and run consecutively to the last page.
-</details>
+* 5.1. The title page shall not include a page number.
+* 5.2. The title page shall be considered page _i_.
+* 5.3. The approval page shall appear as page _ii_. 
+* 5.4. The dedication page shall appear as page _iii_, if present.
+* 5.5. The acknowledgments shall appear as page _iv_, if present.
+* 5.6. The abstract shall appear as page _v_.
+* 5.7. The summary shall appear as page _vi_.
+* 5.8. The table of contents shall appear as page _vii_. 
+* 5.9. The list of figures shall appear as page _ix_, if present.
+* 5.10. The list of tables shall appear as page _iv_, if present.
+* 5.11. The list of symbols shall appear as page _x_, if present.
+* 5.12. The list of acronyms and abbreviations shall appear as page _xi_, if present.
+* 5.13. Arabic numerals shall be used for the rest of the pages.
+* 5.14. Each page shall be numbered unless there is a full-page landscape Figure or Table present on a page; page numbers are not printed on such pages, but the numbers continue to increment.
+* 5.15. Page numbers shall be placed 2 cm from the top and the right edges of the pages.
+* 5.16. The font size of page numbers shall be 12 points.
+* 5.17. Page numbers shall not include suffixes (such as 25a, 25b, etc.) or punctuation (such as a dash or a period).
+* 5.18. The numbering in the main body of the thesis shall begin with page 1 and run consecutively to the last page.
 
 <details>
 <summary><b>6. Headings </b></summary>
