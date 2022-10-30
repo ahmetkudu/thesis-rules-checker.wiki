@@ -132,23 +132,27 @@ Lastname F., "Title of Patent", U.S. Patent Number, Month Day, Year. Available: 
 * 10.14. Preprint references shall be in the following format:
 Authorsurname, F.A., "Title of the Material", arXiv Preprint number, Publishing Year.
 
-<details>
-<summary><b>11. Mathematical Expressions</b></summary>
+# 11. Mathematical Expressions
 
-  * 11.1 Mathematical symbols and expressions within the text should be written with the same font used in the equation or equation array environments in order to separate them from the regular text could be italic font.  
-  * 11.2 Mathematical expressions, equations and equation arrays should be part of the text and should be treated as images or floating object. This means that :
-    * (i) They should be placed with one line spacing between preceding and following text.
-    * (ii) If they finish the sentence, they should be ended with a full stop. 
-    * (iii) If the sentence continues after the mathematical expression, it should not have a paragraph indentation. 
-    * (iv) If the sentence continues after the mathematical expression, it should not start with a capital letter.
-  * 11.3 Multiple equations or mathematical expressions should be written in an equation array environment. This guarantees:
-    * (i) the single line spacing between these expressions. 
-    * (ii) the individual lines should be aligned such that the first equality (or inequality or similarity) signs are in line with each other. 
-  * 11.4 Mathematical expressions should be referred to after they appear first and not before. Try to avoid forward referencing. 
-    * (i) the single line spacing between these expressions. 
-    * (ii) the individual lines should be aligned such that the first equality (or inequality or similarity) signs are in line with each other. 
+## 11.1. Font
 
-</details>
+* 11.1.1. Mathematical symbols and expressions within the text shall be written with the same font used in the equation or equation array environments in order to separate them from the regular text that could be in italics.
+
+## 11.2. Mathematical Expressions as Text Elements
+
+* 11.2.1. Mathematical expressions shall be placed with one line spacing between the preceding and the following text.
+* 11.2.2. If mathematical expressions finish the sentence, they shall be ended with a full stop. 
+* 11.2.3. If the sentence continues after the mathematical expression, it shall not have a paragraph indentation. 
+* 11.2.4. If the sentence continues after the mathematical expression, it shall not start with a capital letter.
+
+## 11.3. Equation Array Environment
+
+11.3.1. There shall be single line spacing between the mathematical expressions in an equation array environment.
+11.3.2. The individual lines shall be aligned such that the first equality, inequality, or similarity signs are in line with each other.
+
+## 11.4. Referencing
+
+11.4.1. A mathematical expression shall not be referenced before its introduction.
 
 <details>
 <summary><b>12. Tables and Figures</b></summary>
