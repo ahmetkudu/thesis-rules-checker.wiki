@@ -108,7 +108,7 @@
 * 9.1. Footnote references shall be indicated in the text by a superscript Arabic number immediately following the word, phrase, or sentence which the footnote concerns.
 * 9.2. Footnotes shall be sequentially numbered on each page and in the entire thesis.
 
-10. Bibliographical Material
+# 10. Bibliographical Material
 
 * 10.1. The references shall be listed in the bibliography in the order of appearance in the text.
 * 10.2. The references shall be enumerated using Arabic numerals e.g. 1., 2., ... (this will be referred to as the "enumerated reference list").
