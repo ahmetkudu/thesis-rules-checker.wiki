@@ -8,7 +8,7 @@
 * [[Thesis Rules]]
 
 ## ✍️ Meeting Notes
-*[10.04.2022](https://github.com/ahmetkudu/thesis-rules-checker/wiki/10.04.2022-Meeting-Notes)
+* [10.04.2022](https://github.com/ahmetkudu/thesis-rules-checker/wiki/10.04.2022-Meeting-Notes)
 
 ## 💪 Personal Effort
 * [[Alihan Çelikcan]]
