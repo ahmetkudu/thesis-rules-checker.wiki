@@ -10,6 +10,9 @@
 ## ✍️ Meeting Notes
 * [Meeting Notes #1 10.04.2022](https://github.com/ahmetkudu/thesis-rules-checker/wiki/10.04.2022-Meeting-Notes)
 
+## 🔬Research
+* [[Web Interface]]
+
 ## 💪 Personal Effort
 * [[Alihan Çelikcan]]
 * [[Ahmet Kudu]]
