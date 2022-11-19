@@ -8,7 +8,8 @@
 * [[Thesis Rules]]
 
 ## ✍️ Meeting Notes
-* [Meeting Notes #1 09.30.2022](https://github.com/ahmetkudu/thesis-rules-checker/wiki/30.09.2022-Meeting-Notes)
+* [Meeting Notes #1 - 09.30.2022](https://github.com/ahmetkudu/thesis-rules-checker/wiki/30.09.2022-Meeting-Notes)
+* [Meeting Notes #2 - 10.25.2022](https://github.com/ahmetkudu/thesis-rules-checker/wiki/10.25.2022-Meeting-Notes)
 
 ## 🔬Research
 * [[Web Interface]]
