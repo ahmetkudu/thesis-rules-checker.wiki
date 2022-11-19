@@ -20,4 +20,4 @@
 |Action|Assignee|Deadline|Issue|
 | --- | --- | --- | --- |
 | Requested to keep meeting notes. | Ahmet Kudu | 11.22.2022 | [#5](https://github.com/ahmetkudu/thesis-rules-checker/issues/5) |
-
+| Web-base deployment and prototype | Alihan Çelikcan | 11.22.2022 | [#5](https://github.com/ahmetkudu/thesis-rules-checker/issues/5) |
