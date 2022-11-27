@@ -16,10 +16,9 @@
 * 1.2.8. The font size shall be at least 8 points in tables.
 * 1.2.9. The font size shall be at least 8 points in superscripts.
 * 1.2.10. The font size shall be at least 8 points in subscripts.
-* 1.2.11. The font size shall be at least 8 points in subscripts.
-* 1.2.12. The font size shall be 10 points in the footnotes.
-* 1.2.13. The font size shall be 10 points in long biographical quotes.
-* 1.2.14. The font size shall be 10 points in extensive quotations.
+* 1.2.11. The font size shall be 10 points in the footnotes.
+* 1.2.12. The font size shall be 10 points in long biographical quotes.
+* 1.2.13. The font size shall be 10 points in extensive quotations.
 
 # 2. Spacing
 
