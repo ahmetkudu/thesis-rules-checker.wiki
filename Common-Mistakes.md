@@ -4,7 +4,7 @@
 * There shall be a space after the periods in academic titles
 * Additional responsibilities of jury members shall not be included unless they are supervisors or co-supervisors
 * Assistant shall be abbreviated as Assist.
-* Assistant shall be abbreviated as Assoc.
+* Associate shall be abbreviated as Assoc.
 * List of abbreviations shall be in alphabetic order, starting with numbers
 * Descriptions in the list of abbreviations shall start with an uppercase letter
 * An empty line shall separate the items in the list of figures and table
