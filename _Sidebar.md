@@ -6,6 +6,7 @@
 
 ### 📁 Appendix
 * [[Thesis Rules]]
+* [[Common Mistakes]]
 
 ## ✍️ Meeting Notes
 * [Meeting Notes #1 - 09.30.2022](https://github.com/ahmetkudu/thesis-rules-checker/wiki/Meeting-Notes-%231---09.30.2022)
