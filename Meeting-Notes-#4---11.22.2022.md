@@ -19,5 +19,6 @@
 # Action Items
 |Action|Assignee|Deadline|Issue|
 | --- | --- | --- | --- |
-| | Ahmet Kudu | 11.22.2022 | [#8](https://github.com/ahmetkudu/thesis-rules-checker/issues/8) |
-| | Alihan Çelikcan | 11.22.2022 | [#11](https://github.com/ahmetkudu/thesis-rules-checker/issues/11) |
+| Adding the common mistakes we can make for the first milestone to the appendix. | Ahmet Kudu and Alihan Çelikcan | 11.29.2022 | [#12](https://github.com/ahmetkudu/thesis-rules-checker/issues/12) |
+| Explaining which rules and how to handle them in the midterm report by drawing a sequence and module diagram.| Ahmet Kudu and Alihan Çelikcan | 11.29.2022 | [#13](https://github.com/ahmetkudu/thesis-rules-checker/issues/13) |
+| UI will be improved. | Ahmet Kudu | 11.29.2022 | [#14](https://github.com/ahmetkudu/thesis-rules-checker/issues/14) |
