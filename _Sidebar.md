@@ -8,6 +8,10 @@
 * [[Thesis Rules]]
 * [[Common Mistakes]]
 
+### :anchor: Progress Report
+* [Midterm Report](https://github.com/ahmetkudu/thesis-rules-checker/files/10146069/CmpE492-Midterm_Report.pdf)
+
+
 ## ✍️ Meeting Notes
 * [Meeting Notes #1 - 09.30.2022](https://github.com/ahmetkudu/thesis-rules-checker/wiki/Meeting-Notes-%231---09.30.2022)
 * [Meeting Notes #2 - 10.25.2022](https://github.com/ahmetkudu/thesis-rules-checker/wiki/Meeting-Notes-%232---10.25.2022)
