@@ -1,4 +1,4 @@
-1. The thesis title shall be in all capital letters
+1. The thesis title shall be in all capital letters ✔️
 2. Only the first letter of surnames shall be in uppercase
 3. The doctorate title shall be written as Ph.D. and not Dr.
 4. There shall be a space after the periods in academic titles
