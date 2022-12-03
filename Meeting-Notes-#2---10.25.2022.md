@@ -10,7 +10,7 @@
 
 
 # Discussion Notes
-- Rearranging specification of requirements and then showing the final working to Egemen hoca. 
+- Rearranging requirements specification and then showing the final work to Egemen İşgüder. 
 - Preparing a prototype to show what the interface will look like
 
 # Action Items
