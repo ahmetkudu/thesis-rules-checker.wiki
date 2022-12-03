@@ -2,7 +2,6 @@
 
 ## 💻 Project
 * [[Requirements]]
-* [[Questions About Requirements]]
 
 ### 📁 Appendix
 * [[Thesis Rules]]
