@@ -12,8 +12,8 @@
 12. Margins for the text shall be 3.5 cm from the top, 2 cm from the right, 2 cm from the bottom, and 3.5 cm from the left
 13. Abbreviations such as Fig. and Sec. are not allowed
 14. There shall be no single line of a paragraph following from the previous page or to the next page
-15. Boldface shall not be used in text
-16. Website URLs shall not be used in text
+15. Boldface shall not be used in text 🚧
+16. Website URLs shall not be used in text 🚧
 17. All captions shall end with a period
 18. References to equations shall be done in parentheses
 19. Paragraphs shall not contain only a single sentence
