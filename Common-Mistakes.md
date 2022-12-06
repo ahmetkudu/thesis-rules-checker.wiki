@@ -9,7 +9,7 @@
 9. Descriptions in the list of abbreviations shall start with an uppercase letter
 10. An empty line shall separate the items in the list of figures and table
 11. Margins for page numbers shall be 2 cm from the top.
-12. Margins for the text shall be 3.5 cm from the top, 2 cm from the right, 2 cm from the bottom, and 3.5 cm from the left
+12. Margins for the text shall be 3.5 cm from the top, 2 cm from the right, 2 cm from the bottom, and 3.5 cm from the left 🚧
 13. Abbreviations such as Fig. and Sec. are not allowed
 14. There shall be no single line of a paragraph following from the previous page or to the next page
 15. Boldface shall not be used in text 🚧
